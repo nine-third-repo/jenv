@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26T07:43:23.387Z",
+  "lastUpdated": "2026-11-30T06:52:16.632Z",
   "jenv": {
     "version": "0.6.9",
     "platforms": {
@@ -57,70 +57,70 @@
               "distribution": "temurin"
             },
             "linux-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/d41c4bfca20e3ee42421eea6e3a18435/redirect",
-              "size": "98.8 MB",
+              "url": "https://api.foojay.io/disco/v3.0/ids/7f6e8fa7389d29e272b9698d27dae1d4/redirect",
+              "size": "96.8 MB",
               "sha256": "",
               "javaVersion": "8.0.514+1",
               "distribution": "temurin"
             },
             "linux-arm64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/1976a15bd11a650ce153add2b1f76bf3/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/b0524f141ac518a6ca2845b854dcbc6a/redirect",
               "size": "97.9 MB",
               "sha256": "",
-              "javaVersion": "8.0.512+9",
+              "javaVersion": "8.0.514+1",
               "distribution": "temurin"
             },
             "macos-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/a319f0c1b424496a32126364e18c884d/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/d8ed3346dddb203d2894e22b85cd9084/redirect",
               "size": "103.1 MB",
               "sha256": "",
-              "javaVersion": "8.0.512+9",
+              "javaVersion": "8.0.514+1",
               "distribution": "temurin"
             }
           },
           "11": {
             "windows-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/a22636247fcb0c480648bc29edc28afa/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/6a9383017f389a560c4fb1d6856f0aaf/redirect",
               "size": "190.3 MB",
               "sha256": "",
-              "javaVersion": "11.0.33+10",
+              "javaVersion": "11.0.33.1+1",
               "distribution": "temurin"
             },
             "linux-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/8cb057d23db9497179f0c7a9dcb5ed0f/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/a0e68c26dd4cd9f0a31cd393f8b55787/redirect",
               "size": "185.5 MB",
               "sha256": "",
-              "javaVersion": "11.0.33+10",
+              "javaVersion": "11.0.33.1+1",
               "distribution": "temurin"
             },
             "linux-arm64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/b90d4d1b36d2da1f36c00b1cd0f8f0d1/redirect",
-              "size": "183.5 MB",
+              "url": "https://api.foojay.io/disco/v3.0/ids/0d73ba5aaf074a160feb42fc8616be6a/redirect",
+              "size": "183.6 MB",
               "sha256": "",
-              "javaVersion": "11.0.33+10",
+              "javaVersion": "11.0.33.1+1",
               "distribution": "temurin"
             },
             "macos-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/de11c6f7b5fde0a820fe6bfc8e857dcf/redirect",
-              "size": "178.7 MB",
+              "url": "https://api.foojay.io/disco/v3.0/ids/234144eb4fa300f8a4954adc00f67ab3/redirect",
+              "size": "178.8 MB",
               "sha256": "",
-              "javaVersion": "11.0.33+10",
+              "javaVersion": "11.0.33.1+1",
               "distribution": "temurin"
             },
             "macos-arm64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/0a4e72e23110e0d00eaa659a3f89c9cd/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/2a214f28bb77c44f811b999e0bfadd79/redirect",
               "size": "176.2 MB",
               "sha256": "",
-              "javaVersion": "11.0.33+10",
+              "javaVersion": "11.0.33.1+1",
               "distribution": "temurin"
             }
           },
           "17": {
             "windows-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/97e7b6c757a9075e00ae993e169420c6/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/f2202edbd953fe395522987b671355e9/redirect",
               "size": "182.3 MB",
               "sha256": "",
-              "javaVersion": "17.0.21+9",
+              "javaVersion": "17.0.21.1+2",
               "distribution": "temurin"
             },
             "linux-x64": {
@@ -131,10 +131,10 @@
               "distribution": "temurin"
             },
             "linux-arm64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/3bba9fbed06e0e78505758bc572cfe19/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/2a1a99fc14e10535f3261dd0c68c9e4b/redirect",
               "size": "183.4 MB",
               "sha256": "",
-              "javaVersion": "17.0.21+9",
+              "javaVersion": "17.0.21.1+2",
               "distribution": "temurin"
             },
             "macos-x64": {
@@ -154,10 +154,10 @@
           },
           "21": {
             "windows-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/24b75c034bab89dfde162735bcae3b96/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/20c86c3c642e377bbc4d0ca4d7cb8511/redirect",
               "size": "195.9 MB",
               "sha256": "",
-              "javaVersion": "21.0.13+9",
+              "javaVersion": "21.0.13.1+2",
               "distribution": "temurin"
             },
             "linux-x64": {
@@ -175,10 +175,10 @@
               "distribution": "temurin"
             },
             "macos-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/f07d8e67b317cd6e21867a4510624e78/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/e126fdedf3e2befd695c5e82dbf73aea/redirect",
               "size": "185.0 MB",
               "sha256": "",
-              "javaVersion": "21.0.13+9",
+              "javaVersion": "21.0.13.1+2",
               "distribution": "temurin"
             },
             "macos-arm64": {
@@ -191,10 +191,10 @@
           },
           "25": {
             "windows-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/d0edfb63e02dc58e61e6c804b15e02e8/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/832ed89f4b59e936e5cbc9a5b76b3411/redirect",
               "size": "134.7 MB",
               "sha256": "",
-              "javaVersion": "25.0.5+8",
+              "javaVersion": "25.0.5.1+2",
               "distribution": "temurin"
             },
             "linux-x64": {
@@ -212,10 +212,10 @@
               "distribution": "temurin"
             },
             "macos-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/5d8d54de3a467a8da01a32410565830f/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/7c3593fb729bc79a24557ddfe52a53a6/redirect",
               "size": "114.8 MB",
               "sha256": "",
-              "javaVersion": "25.0.5+8",
+              "javaVersion": "25.0.5.1+2",
               "distribution": "temurin"
             },
             "macos-arm64": {
@@ -361,7 +361,7 @@
             },
             "linux-arm64": {
               "url": "https://api.foojay.io/disco/v3.0/ids/e682a48222df7032ba9445ce34bc18e3/redirect",
-              "size": "202.7 MB",
+              "size": "-1 B",
               "sha256": "",
               "javaVersion": "21.0.13.1+2",
               "distribution": "zulu"
@@ -405,7 +405,7 @@
             },
             "macos-x64": {
               "url": "https://api.foojay.io/disco/v3.0/ids/15ebf89e4ae993517e940bc746037fba/redirect",
-              "size": "216.1 MB",
+              "size": "-1 B",
               "sha256": "",
               "javaVersion": "25.0.5.1+2",
               "distribution": "zulu"
