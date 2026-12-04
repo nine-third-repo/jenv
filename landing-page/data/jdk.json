@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T06:52:16.632Z",
+  "lastUpdated": "2026-12-04T00:37:52.658Z",
   "jenv": {
     "version": "0.6.9",
     "platforms": {
@@ -50,10 +50,10 @@
         "versions": {
           "8": {
             "windows-x64": {
-              "url": "https://api.foojay.io/disco/v3.0/ids/ff930946cb8562d05cc7345ad4164cf6/redirect",
+              "url": "https://api.foojay.io/disco/v3.0/ids/5034a9a9af1a6eec938222885dd04130/redirect",
               "size": "101.6 MB",
               "sha256": "",
-              "javaVersion": "8.0.512+9",
+              "javaVersion": "8.0.514+1",
               "distribution": "temurin"
             },
             "linux-x64": {
